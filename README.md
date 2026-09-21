@@ -54,7 +54,7 @@
 />
 
 - 🌱 I'm currently working as a **Java Software Engineer**
-- 👨🏿‍💻All of my projects are available at [www.pranishtuladhar.com.np](www.pranishtuladhar.com.np)
+- 👨🏿‍💻All of my projects are available at [www.pranishtuladhar.com.np](http://pranishtuladhar.com.np/?i=1#hero)
 - 📫 How to reach me **pranishtuladhar9@gmail.com**
 
 <!-- # $\mathfrak{{\color{#9f4bff}Connect\ with\ me:}}\ $ -->
