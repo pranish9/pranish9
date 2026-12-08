@@ -5,6 +5,10 @@ on:
   schedule:
     - cron: '0 18 * * *' # 18:00 UTC is just before midnight in Nepal, so each day's commits are counted
   workflow_dispatch:
+  # Also when this file changes, so a new setup draws its first images straight away
+  push:
+    paths:
+      - .github/workflows/profile-art.yml
 
 permissions:
   contents: write
