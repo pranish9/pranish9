@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://pranishtuladhar.com.np">
-    <img src="https://readme-typing-svg.demolab.com?font=Figtree&weight=600&size=22&pause=1200&color=1455D9&center=true&vCenter=true&width=620&lines=I+design+it%2C+build+it+and+ship+it.;Spring+Boot+%C2%B7+React+%C2%B7+Docker+%C2%B7+CI%2FCD;Websites+and+apps+for+businesses+in+Nepal+and+abroad." alt="I design it, build it and ship it." />
+    <img src="https://readme-typing-svg.demolab.com?font=Figtree&weight=600&size=22&pause=1200&color=1455D9&center=true&vCenter=true&width=620&lines=I+design+it%2C+build+it+and+ship+it.;MERN+%C2%B7+PERN+%C2%B7+Spring+Boot+full-stack+apps;Docker+%C2%B7+CI%2FCD+%C2%B7+Linux+servers;Websites+and+apps+for+businesses+in+Nepal+and+abroad." alt="I design it, build it and ship it." />
   </a>
 </p>
 
@@ -19,7 +19,7 @@
 
 ### 👋 Namaste! I'm Pranish
 
-I build complete products: the **Figma design**, the **Spring Boot and React code**, and the **pipelines and servers** that keep them running.
+I build complete products: the **Figma design**, the **MERN, PERN or Spring Boot code**, and the **pipelines and servers** that keep them running.
 
 - 🛠️ **Now:** Full Stack and DevOps Engineer at **J-NEX Nepal**, and freelance UI/UX designer at **Mindrisers Technologies**
 - 🎓 BICT, Virinchi College · former **Microsoft Learn Student Ambassador**
@@ -27,12 +27,22 @@ I build complete products: the **Figma design**, the **Spring Boot and React cod
 - 🧑‍🏫 Taught **30+ UI/UX workshops** to **200+ students**
 - 💼 **Open to freelance work:** websites, web apps, UI/UX and DevOps. [Get a free quote →](https://pranishtuladhar.com.np/#contact)
 
+### 🧩 Full-stack apps I build
+
+| Stack | What's in it | |
+| --- | --- | --- |
+| **MERN** | MongoDB · Express · React · Node.js | <img height="36" src="https://skillicons.dev/icons?i=mongodb,express,react,nodejs" alt="MongoDB, Express, React, Node.js" /> |
+| **PERN** | PostgreSQL · Express · React · Node.js | <img height="36" src="https://skillicons.dev/icons?i=postgres,express,react,nodejs" alt="PostgreSQL, Express, React, Node.js" /> |
+| **Spring Boot** | Java · Spring Boot · Spring Security · React · MySQL or PostgreSQL | <img height="36" src="https://skillicons.dev/icons?i=java,spring,react,mysql,postgres" alt="Java, Spring Boot, React, MySQL, PostgreSQL" /> |
+
+Deployed with Docker, a GitHub Actions CI/CD pipeline and a Linux server or cloud host.
+
 ### 🧰 Tech stack
 
 <table>
   <tr>
     <td><b>Backend</b></td>
-    <td><img src="https://skillicons.dev/icons?i=java,spring,hibernate,mysql,postman" alt="Java, Spring Boot, Hibernate, MySQL, Postman" /></td>
+    <td><img src="https://skillicons.dev/icons?i=java,spring,hibernate,nodejs,express,mongodb,postgres,mysql,postman" alt="Java, Spring Boot, Hibernate, Node.js, Express, MongoDB, PostgreSQL, MySQL, Postman" /></td>
   </tr>
   <tr>
     <td><b>Frontend</b></td>
