@@ -1,233 +1,117 @@
-<!-- <h1 align="center">ज्वजलपा 👋🏿, जिगू नां Pranish Raj Tuladhar खः।</h1> -->
+<a id="top"></a>
 
-<!-- $${\color{#9f4bff}Connect \space \color{#ffffff}With \space \color{#9f4bff}Me}$$
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:19345C,100:1455D9&height=210&section=header&text=Pranish%20Raj%20Tuladhar&fontSize=46&fontColor=F4F7FF&fontAlignY=36&desc=Full-stack%20and%20DevOps%20engineer%20%C2%B7%20UI%2FUX%20designer%20%C2%B7%20Kathmandu&descSize=17&descAlignY=58&animation=fadeIn" alt="Pranish Raj Tuladhar, full-stack and DevOps engineer and UI/UX designer in Kathmandu" />
 
-> text$${\color{#9f4bff}Connect \space \color{#ffffff}With \space \color{#9f4bff}Me}$$
-
-```diff
-- text in red
-+ text in green
-! text in orange
-# text in gray
-@@ text in purple (and bold)@@
-``` -->
-
-<div id="top"></div>
-
-<h1 align="center">
-  <img
-      src="https://readme-typing-svg.demolab.com?font=Roboto+Slab&color=9f4bff&size=30&center=true&vCenter=true&width=450&lines=Welcome+To+My+Profile;नमस्कार 🙏🏿! म Pranish Raj Tuladhar;A+Devops+Engineer;"
-      alt="नमस्कार 🙏🏿! म Pranish Raj Tuladhar"
-  />
-  <br/>
-  <div>
-      <!-- <img
-        alt="Link to my GitHub"
-        src="https://img.shields.io/github/followers/purnasth?style=for-the-badge&labelColor=7E3ACE&color=000000"
-      /> -->
-    <img
-        alt="github repos"
-        src="https://badges.strrl.dev/repos/pranish9?color=000000&style=for-the-badge&labelColor=7E3ACE"
-    />
-   <img
-        alt="commits today"
-        src="https://badges.strrl.dev/commits/daily/pranish9?color=000000&style=for-the-badge&labelColor=7E3ACE"
-    />
-    <img
-        alt="commits this week"
-        src="https://badges.strrl.dev/commits/weekly/pranish9?color=000000&style=for-the-badge&labelColor=7E3ACE"
-    />
-    <img
-        alt="commits this month"
-        src="https://badges.strrl.dev/commits/monthly/pranish9?color=000000&style=for-the-badge&labelColor=7E3ACE"
-    />
-   <img
-        alt="all commits"
-        src="https://badges.strrl.dev/commits/all/pranish9?color=000000&style=for-the-badge&labelColor=7E3ACE"
-    />
-  </div>
-</h1>
-
-<img
-  src="https://komarev.com/ghpvc/?username=pranish9&label=Profile%20views&color=7E3ACE&style=for-the-badge"
-  alt="Profile Views"
-/>
-
-- 🌱 I'm currently working as a **Java Software Engineer**
-- 👨🏿‍💻All of my projects are available at [www.pranishtuladhar.com.np](http://pranishtuladhar.com.np/?i=1#hero)
-- 📫 How to reach me **pranishtuladhar9@gmail.com**
-
-<!-- # $\mathfrak{{\color{#9f4bff}Connect\ with\ me:}}\ $ -->
-
-<!-- $\mathfrak{{\color{#9f4bff}Connect \space \color{#ffffff} with \space \color{#9f4bff} me:}}\ $ -->
-
-<!-- # Connect with me: -->
-
-<img src="https://readme-typing-svg.demolab.com?font=Roboto+Slab&color=9f4bff&size=30&center=true&vCenter=true&width=260&lines=Connect+With+Me+:" alt="Connect with me:"/>
-
-<!-- $${\color{#9f4bff}Connect \space \color{#ffffff}With \space \color{#9f4bff}Me}$$
-
-$${\color{#9f4bff}CONNECT\ WITH\ ME :}$$ -->
-
-<p align="left">
-  <a href="https://www.linkedin.com/in/pranish-r-tuladhar-67aa38217" target="blank">
-    <img src="https://skillicons.dev/icons?i=linkedin" />
+<p align="center">
+  <a href="https://pranishtuladhar.com.np">
+    <img src="https://readme-typing-svg.demolab.com?font=Figtree&weight=600&size=22&pause=1200&color=1455D9&center=true&vCenter=true&width=620&lines=I+design+it%2C+build+it+and+ship+it.;Spring+Boot+%C2%B7+React+%C2%B7+Docker+%C2%B7+CI%2FCD;Websites+and+apps+for+businesses+in+Nepal+and+abroad." alt="I design it, build it and ship it." />
   </a>
 </p>
 
-<!-- # ${{\color{#9f4bff}Languages\ and\ Tools:}}\ $ -->
+<p align="center">
+  <a href="https://pranishtuladhar.com.np"><img src="https://img.shields.io/badge/Portfolio-pranishtuladhar.com.np-1455D9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/pranish-tuladhar"><img src="https://img.shields.io/badge/LinkedIn-Connect-19345C?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:pranishtuladhar9@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hello-19345C?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://pranishtuladhar.com.np/#contact"><img src="https://img.shields.io/badge/Hire%20me-Free%20quote-1455D9?style=for-the-badge&logo=rocket&logoColor=white&labelColor=19345C" alt="Hire me" /></a>
+</p>
 
-<!-- # $\mathcal{{\color{#9f4bff}Languages\ and\ Tools:}}\ $ -->
+---
 
-<!-- # $\mathbb{{\color{#9f4bff}Languages\ and\ Tools:}}\ $ -->
+### 👋 Namaste! I'm Pranish
 
-<!-- # $\mathfrak{{\color{#9f4bff}Languages\ and\ Tools:}}\ $ -->
+I build complete products: the **Figma design**, the **Spring Boot and React code**, and the **pipelines and servers** that keep them running.
 
-<!-- # Languages and Tools: -->
-<img src="https://readme-typing-svg.demolab.com?font=Roboto+Slab&color=9f4bff&size=30&center=true&vCenter=true&width=315&lines=Languages+And+Tools+:" alt="Languages And Tools:"/>
+- 🛠️ **Now:** Full Stack and DevOps Engineer at **J-NEX Nepal**, and freelance UI/UX designer at **Mindrisers Technologies**
+- 🎓 BICT, Virinchi College · former **Microsoft Learn Student Ambassador**
+- 🏆 1st place at **Pixel Purse** (DesignXplore 2024) · Runner-up at **IS Hackathon 2024**
+- 🧑‍🏫 Taught **30+ UI/UX workshops** to **200+ students**
+- 💼 **Open to freelance work:** websites, web apps, UI/UX and DevOps. [Get a free quote →](https://pranishtuladhar.com.np/#contact)
 
-<img
-  src="https://skillicons.dev/icons?i=git,github,html,css,sass,bootstrap,tailwind,js,react,nodejs,php,mysql,c,cpp,py,ps,figma,ae,powerpoint"
-/>
+### 🧰 Tech stack
 
-<!-- # $\mathfrak{{\color{#9f4bff}Stats\ and\ Streaks:}}\ $ -->
+<table>
+  <tr>
+    <td><b>Backend</b></td>
+    <td><img src="https://skillicons.dev/icons?i=java,spring,hibernate,mysql,postman" alt="Java, Spring Boot, Hibernate, MySQL, Postman" /></td>
+  </tr>
+  <tr>
+    <td><b>Frontend</b></td>
+    <td><img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,tailwind,html,css" alt="React, Next.js, TypeScript, JavaScript, Tailwind CSS, HTML, CSS" /></td>
+  </tr>
+  <tr>
+    <td><b>DevOps & cloud</b></td>
+    <td><img src="https://skillicons.dev/icons?i=docker,githubactions,linux,nginx,kubernetes,terraform,azure,cloudflare,vercel" alt="Docker, GitHub Actions, Linux, Nginx, Kubernetes, Terraform, Azure, Cloudflare, Vercel" /></td>
+  </tr>
+  <tr>
+    <td><b>Design, IoT & tools</b></td>
+    <td><img src="https://skillicons.dev/icons?i=figma,cpp,arduino,git,github" alt="Figma, C++, Arduino, Git, GitHub" /></td>
+  </tr>
+</table>
 
-<!-- # Stats and Streaks: -->
-<img src="https://readme-typing-svg.demolab.com?font=Roboto+Slab&color=9f4bff&size=30&center=true&vCenter=true&width=270&lines=Stats+And+Streaks+:" alt="Stats And Streaks:"/>
+### 🚀 Featured work
 
-<!--Previous Stats and Streaks-->
-<!-- <p>
-    <img
-    align="center"
-    src="https://github-readme-stats.vercel.app/api?username=purnasth&show_icons=true&locale=en&theme=midnight-purple"
-    alt="purnasth github stats"
-  />
-  <img
-  align="center"
-  src="https://github-readme-streak-stats.herokuapp.com/?user=purnasth&theme=midnight-purple"
-    alt="purnasth github streaks"
-  />
-</p> -->
-<!--Previous Stats and Streaks-->
-<div align="center">
-<!--   <img
-    height="180em"
-    src="https://github-readme-stats-Carol42.vercel.app/api?username=purnasth&count_private=true&show_icons=true&theme=midnight-purple&hide_border=true&hide_title=true"
-    alt="my github stats"
-    /> -->
-  <img
-    height="180em"
-    src="https://github-readme-stats-Carol42.vercel.app/api?username=pranish9&count_private=true&show_icons=true&theme=midnight-purple&bg_color=0,130F40,000000&hide_border=true&hide_title=true"
-    alt="github stats"
-  />
-    <img
-    height="180em"
-    src="https://streak-stats.demolab.com/?user=pranish9&theme=midnight-purple&hide_border=true"
-    alt="streak stats"
-  />
-</div>
-<br />
-<div align="center">
- <img
-    alt="Commit activity"
-    src="https://github-profile-trophy.vercel.app/?username=pranish9&theme=darkhub&column=9&no-frame=true&margin-w=15&margin-h=15"
-  />
-<!--  <img
-    alt="Commit activity"
-    src="https://github-profile-trophy.vercel.app/?username=purnasth&theme=juicyfresh&column=5&margin-w=15&margin-h=15"
-  /> -->
-</div>
-<br />
-<div align="center">
-  <img
-    alt="GitHub repo size"
-    src="https://img.shields.io/github/repo-size/pranish9/pranish9?color=9f4bff&logo=github&style=for-the-badge&logoColor=9f4bff"
-  />
-  <img
-    alt="GitHub forks"
-    src="https://img.shields.io/github/forks/pranish9/pranish9?color=9f4bff&logo=github&style=for-the-badge&logoColor=9f4bff"
-  />
-  <img
-    alt="GitHub Repo stars"
-    src="https://img.shields.io/github/stars/pranish9/purnasth?color=9f4bff&logo=github&style=for-the-badge&logoColor=9f4bff"
-  />
-  <img
-    alt="Last commit"
-    src="https://img.shields.io/github/last-commit/pranish9/pranish9?color=9f4bff&logo=git&logoColor&style=for-the-badge"
-  />
-  <img
-    alt="Commit activity"
-    src="https://img.shields.io/github/commit-activity/m/pranish9/pranish9?color=9f4bff&logo=git&logoColor&style=for-the-badge"
-  />
-</div>
-<br />
+| Project | What it is | Built with |
+| --- | --- | --- |
+| **[PatronNP](https://github.com/pranish9/PatronNP)** | Creator support platform for Nepal: memberships, donations and posts, with eSewa and Khalti payments | Spring Boot · Spring Security · React · MySQL |
+| **[AI Resume Analyser](https://github.com/pranish9/AI-Resume-Analyzer-Smart-Resume-Insights-Scoring-Engine-Spring-boot-Hibernate-Spring-AI-Azure-OpenAI)** | Scores a resume against a job description and lists skill gaps · [demo](https://www.youtube.com/watch?v=rHX43PKg65o) | Spring Boot · Spring AI · Azure OpenAI |
+| **[Care Sathi](https://github.com/pranish9/Health-Guardian-IOT-ArdinoCloud)** | IoT health monitor for elderly people with live vitals and WhatsApp alerts · 🥈 IS Hackathon 2024 | C++ · ESP32 · Arduino Cloud |
+| **[TiffinSathi](https://github.com/pranish9/TiffinSathi)** | Meal subscription marketplace; I led the team and built the REST APIs | Spring Boot · MySQL · React · Figma |
+| **[Kathmandu Repairing Center](https://krc-website1.vercel.app)** | 27-page company site with services, technicians and online booking | React · Vite · Tailwind CSS |
+| **[MakeLocalTrip](https://www.figma.com/design/bOhslG7fKnvsN3c1i6oMvS/makelocaltrip?node-id=3263-101)** | Travel app that matches travellers with verified locals, in 3 languages | Figma · Design system |
 
-<!--
-<details>
-<summary>Click here for a cute surprise! :3</summary>
-<img src="https://cat-gifs.cyclic.app">
-</details>
--->
+<p align="right"><a href="https://pranishtuladhar.com.np/work">See all projects →</a></p>
 
+### 📈 GitHub activity
 
-<!--
-<details align="center">
-  <summary>My GitHub stats</summary>
-  <br />
-  <div align="center">
-    <img
-      alt="github achievements"
-      src="https://github-profile-trophy.vercel.app/?username=purnasth&theme=darkhub&no-frame=true&column=10"
-    />
-  </div>
-  -->
-  <!--Most Used Languages-->
-  <!-- <img height=180em src="https://github-readme-stats-Carol42.vercel.app/api/top-langs/?username=purnasth&theme=midnight-purple&hide_border=true&layout=compact&custom_title=Most+Used+Languages*&langs_count=10" alt="most used languages" /> -->
-  <!--Most Used Languages-->
-  <!-- <a href="https://github.com/ryo-ma/github-profile-trophy"> </a> -->
+<!-- Every card has a light and a dark version, picked by the visitor's GitHub theme -->
 
-  <!--Github Contributor Stats-->
-  <!-- <img
-      src="https://github-contributor-stats.vercel.app/api?username=purnasth&&theme=midnight-purple"
-      alt="contribution stats"
-    /> -->
-  <!--Github Contributor Stats-->
-  <!--     <sup><b>*Note:</b> Top languages is only a metric of the languages my public code consists of and doesn't reflect experience or skill level.</sup> -->
-  <!--
-</details>
--->
-<br/>
+<!-- 3D contribution city: drawn daily into profile-3d-contrib/ by .github/workflows/profile-art.yml -->
+<p align="center">
+  <img width="100%" src="./profile-3d-contrib/profile-night-view.svg" alt="3D view of pranish9's GitHub contributions" />
+</p>
 
-<!--
-<details align="center">
-  <summary>Profile visitors</summary>
-  <br />
-  <div align="center">
-    <img
-      alt="visitors counter"
-      src="https://profile-counter.glitch.me/purnasth/count.svg"
-    />
-  </div>
-</details>
--->
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-Carol42.vercel.app/api?username=pranish9&count_private=true&show_icons=true&include_all_commits=true&rank_icon=github&bg_color=0D1B33&title_color=70A9FF&icon_color=70A9FF&text_color=C9D3E3&ring_color=70A9FF&hide_border=true&border_radius=12" />
+    <img height="170" src="https://github-readme-stats-Carol42.vercel.app/api?username=pranish9&count_private=true&show_icons=true&include_all_commits=true&rank_icon=github&bg_color=F4F7FF&title_color=1455D9&icon_color=1455D9&text_color=19345C&ring_color=1455D9&hide_border=true&border_radius=12" alt="GitHub stats for pranish9" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-Carol42.vercel.app/api/top-langs/?username=pranish9&layout=compact&langs_count=8&bg_color=0D1B33&title_color=70A9FF&text_color=C9D3E3&hide_border=true&border_radius=12" />
+    <img height="170" src="https://github-readme-stats-Carol42.vercel.app/api/top-langs/?username=pranish9&layout=compact&langs_count=8&bg_color=F4F7FF&title_color=1455D9&text_color=19345C&hide_border=true&border_radius=12" alt="Most used languages" />
+  </picture>
+</p>
 
-<div align="center">
-    <img
-      alt="Thanks for your visit"
-      src="https://readme-typing-svg.demolab.com?font=Roboto+Slab&size=24&pause=1000&color=9f4bff&center=true&vCenter=true&width=635&lines=Thanks+for+your+visit!;Let's+create+something+amazing+together+!;"
-    />
-</div>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=pranish9&background=0D1B33&border=0D1B33&ring=70A9FF&fire=70A9FF&currStreakLabel=70A9FF&sideLabels=C9D3E3&currStreakNum=F4F7FF&sideNums=F4F7FF&dates=8293AE&stroke=C9D3E340&border_radius=12" />
+    <img src="https://streak-stats.demolab.com/?user=pranish9&background=F4F7FF&border=F4F7FF&ring=1455D9&fire=1455D9&currStreakLabel=1455D9&sideLabels=19345C&currStreakNum=19345C&sideNums=19345C&dates=55698A&stroke=19345C30&border_radius=12" alt="GitHub streak for pranish9" />
+  </picture>
+</p>
 
-<div align="right">
-<!--   <a href="#top"
-    ><img
-      src="https://img.shields.io/static/v1?label&message=back+to+top&color=7E3ACE&style=flat&logo&hide_border=true&hide_title=true"
-      alt="back to top"
-  /></a> -->
-  
-  <a href="#top"
-    ><img
-      src="https://img.shields.io/badge/Back_To_Top-blueviolet?style=for-the-badge"
-      alt="back to top"
-  /></a>
-</div>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph-two.vercel.app/graph?username=pranish9&bg_color=0D1B33&color=C9D3E3&title_color=70A9FF&line=70A9FF&point=F4F7FF&area=true&area_color=1455D9&hide_border=true&radius=12&custom_title=Contributions%20this%20month" />
+    <img width="100%" src="https://github-readme-activity-graph-two.vercel.app/graph?username=pranish9&bg_color=F4F7FF&color=19345C&title_color=1455D9&line=1455D9&point=19345C&area=true&area_color=70A9FF&hide_border=true&radius=12&custom_title=Contributions%20this%20month" alt="Contributions this month" />
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-trophies.vercel.app/?username=pranish9&theme=darkhub&no-frame=true&no-bg=true&margin-w=10&column=7" />
+    <img src="https://github-trophies.vercel.app/?username=pranish9&theme=flat&no-frame=true&no-bg=true&margin-w=10&column=7" alt="GitHub trophies" />
+  </picture>
+</p>
+
+<!-- The snake eats the contribution grid; drawn daily onto the output branch by the same workflow -->
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/pranish9/pranish9/output/snake-dark.svg" />
+    <img width="100%" src="https://raw.githubusercontent.com/pranish9/pranish9/output/snake.svg" alt="Snake eating pranish9's contribution graph" />
+  </picture>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=pranish9&label=Profile%20views&color=1455D9&style=flat-square" alt="Profile views" />
+</p>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1455D9,100:19345C&height=110&section=footer" alt="" />

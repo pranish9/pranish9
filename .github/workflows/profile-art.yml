@@ -1,0 +1,46 @@
+# Redraws the README's 3D contribution city and contribution snake every day (and on demand from the Actions tab)
+name: Profile art
+
+on:
+  schedule:
+    - cron: '0 18 * * *' # 18:00 UTC is just before midnight in Nepal, so each day's commits are counted
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  contrib-3d:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: yoshi389111/github-profile-3d-contrib@v0.9.3
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USERNAME: ${{ github.repository_owner }}
+      - name: Commit the new images
+        run: |
+          git config user.name github-actions
+          git config user.email github-actions@github.com
+          git add profile-3d-contrib
+          if git commit -m "Redraw 3D contribution graph"; then
+            git pull --rebase && git push
+          fi
+
+  snake:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          # The site's Royal Blue palette: dots from paper to navy
+          outputs: |
+            dist/snake.svg?color_snake=#1455D9&color_dots=#E7EEFC,#C9DCFF,#70A9FF,#1455D9,#19345C
+            dist/snake-dark.svg?palette=github-dark&color_snake=#70A9FF&color_dots=#161B22,#19345C,#1E4FA8,#1455D9,#70A9FF
+      - name: Publish to the output branch
+        uses: crazy-max/ghaction-github-pages@v5
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
