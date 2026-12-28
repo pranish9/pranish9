@@ -21,7 +21,7 @@
 
 I build complete products: the **Figma design**, the **MERN, PERN or Spring Boot code**, and the **pipelines and servers** that keep them running.
 
-- 🛠️ **Now:** Full Stack and DevOps Engineer at **J-NEX Nepal**, and freelance UI/UX designer at **Mindrisers Technologies**
+- 🛠️ **Now:** Junior Software Engineer at **J-NEX Nepal**, and freelance UI/UX designer at **Mindrisers Technologies**
 - 🎓 BICT, Virinchi College · former **Microsoft Learn Student Ambassador**
 - 🏆 1st place at **Pixel Purse** (DesignXplore 2024) · Runner-up at **IS Hackathon 2024**
 - 🧑‍🏫 Taught **30+ UI/UX workshops** to **200+ students**
