@@ -112,16 +112,18 @@ Deployed with Docker, a GitHub Actions CI/CD pipeline and a Linux server or clou
   </picture>
 </p>
 
-<!-- The snake eats the contribution grid; drawn daily onto the output branch by the same workflow -->
+<!-- One peak per week of contributions; redrawn daily into art/ by scripts/himalaya.mjs -->
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/pranish9/pranish9/output/snake-dark.svg" />
-    <img width="100%" src="https://raw.githubusercontent.com/pranish9/pranish9/output/snake.svg" alt="Snake eating pranish9's contribution graph" />
+    <source media="(prefers-color-scheme: dark)" srcset="./art/himalaya-night.svg" />
+    <img width="100%" src="./art/himalaya-day.svg" alt="The last year of pranish9's GitHub contributions drawn as a Himalayan mountain range" />
   </picture>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=pranish9&label=Profile%20views&color=1455D9&style=flat-square" alt="Profile views" />
+  🏔️ <b>Every peak is one week of my code.</b> The busier the week, the higher the mountain. Redrawn every night from Kathmandu.
 </p>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1455D9,100:19345C&height=110&section=footer" alt="" />
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=pranish9&label=Visitors&color=1455D9&style=for-the-badge" alt="Profile visitors" />
+</p>
