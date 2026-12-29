@@ -1,19 +1,59 @@
 <a id="top"></a>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:19345C,100:1455D9&height=210&section=header&text=Pranish%20Raj%20Tuladhar&fontSize=46&fontColor=F4F7FF&fontAlignY=36&desc=Full-stack%20and%20DevOps%20engineer%20%C2%B7%20UI%2FUX%20designer%20%C2%B7%20Kathmandu&descSize=17&descAlignY=58&animation=fadeIn" alt="Pranish Raj Tuladhar, full-stack and DevOps engineer and UI/UX designer in Kathmandu" />
+<!-- The header and buttons are drawn for this page and live in art/ -->
+<a href="https://pranishtuladhar.com.np">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./art/header-night.svg" />
+    <img width="100%" src="./art/header-day.svg" alt="Pranish Raj Tuladhar. I design it, I build it, I ship it. Full-stack and DevOps engineer and UI/UX designer in Kathmandu, open to freelance work." />
+  </picture>
+</a>
 
 <p align="center">
-  <a href="https://pranishtuladhar.com.np">
-    <img src="https://readme-typing-svg.demolab.com?font=Figtree&weight=600&size=22&pause=1200&color=1455D9&center=true&vCenter=true&width=620&lines=I+design+it%2C+build+it+and+ship+it.;MERN+%C2%B7+PERN+%C2%B7+Spring+Boot+full-stack+apps;Docker+%C2%B7+CI%2FCD+%C2%B7+Linux+servers;Websites+and+apps+for+businesses+in+Nepal+and+abroad." alt="I design it, build it and ship it." />
-  </a>
+  <a href="https://pranishtuladhar.com.np"><img src="./art/button-site.svg" alt="See my website" /></a>
+  <a href="https://pranishtuladhar.com.np/#contact"><img src="./art/button-quote.svg" alt="Get a free quote" /></a>
+  <a href="https://www.linkedin.com/in/pranish-tuladhar"><img src="./art/button-linkedin.svg" alt="LinkedIn" /></a>
+  <a href="mailto:pranishtuladhar9@gmail.com"><img src="./art/button-email.svg" alt="Email me" /></a>
 </p>
 
-<p align="center">
-  <a href="https://pranishtuladhar.com.np"><img src="https://img.shields.io/badge/Portfolio-pranishtuladhar.com.np-1455D9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/pranish-tuladhar"><img src="https://img.shields.io/badge/LinkedIn-Connect-19345C?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:pranishtuladhar9@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hello-19345C?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://pranishtuladhar.com.np/#contact"><img src="https://img.shields.io/badge/Hire%20me-Free%20quote-1455D9?style=for-the-badge&logo=rocket&logoColor=white&labelColor=19345C" alt="Hire me" /></a>
-</p>
+### 👇 What brings you here? Click one
+
+<details>
+<summary><b>🚀 I need a website or an app</b></summary>
+<br />
+
+| What I can do for you | Starts from |
+| --- | --- |
+| Website or web app | Rs 15,000 in Nepal · $400 abroad |
+| UI/UX and brand design | Rs 20,000 · $300 |
+| Full-stack development | Rs 80,000 · $1,200 |
+| DevOps and deployment | Rs 20,000 · $300 |
+
+You get a free call, a fixed price in writing within 2 days, and 30 days of support after launch.
+
+**[Get a free quote →](https://pranishtuladhar.com.np/#contact)** · [Chat on WhatsApp](https://wa.me/9779861882575)
+
+</details>
+
+<details>
+<summary><b>💼 I'm hiring</b></summary>
+<br />
+
+- **Now:** Junior Software Engineer at J-NEX Nepal
+- **Works with:** Java, Spring Boot, React, TypeScript, Node.js, MySQL, PostgreSQL, Docker, GitHub Actions
+- **Download my CV:** [Developer](https://pranishtuladhar.com.np/pranish-tuladhar-cv-developer.pdf) · [UI/UX](https://pranishtuladhar.com.np/pranish-tuladhar-cv-uiux.pdf)
+- **See my** [experience](https://pranishtuladhar.com.np/work#experience) and [certificates](https://pranishtuladhar.com.np/work#certificates)
+
+</details>
+
+<details>
+<summary><b>👀 Just show me the good stuff</b></summary>
+<br />
+
+- **Try a live site:** [Kathmandu Repairing Center](https://krc-website1.vercel.app) or [Bosai Mitra](https://bosai-mitra-website.vercel.app)
+- **Read real code:** [PatronNP](https://github.com/pranish9/PatronNP), a creator support platform with eSewa and Khalti payments
+- **Watch a demo:** [AI Resume Analyser](https://www.youtube.com/watch?v=rHX43PKg65o) · [Care Sathi](https://www.youtube.com/shorts/1jBz9HdoDvo)
+
+</details>
 
 ---
 
